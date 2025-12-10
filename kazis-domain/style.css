@@ -1,0 +1,73 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #02020C;
+    overflow: hidden;
+    color: white;
+}
+
+header {
+    position: fixed;
+    z-index: 10;
+    width: 100%;
+    padding: 12px;
+    background: rgba(0,0,0,0.4);
+    backdrop-filter: blur(4px);
+}
+
+.subtitle {
+    margin: 0;
+    font-size: 12px;
+    opacity: 0.6;
+}
+
+.modePanel {
+    position: fixed;
+    left: 10px;
+    top: 90px;
+    width: 260px;
+    height: 70vh;
+    z-index: 10;
+    background: rgba(0,0,0,0.35);
+    border: 1px solid rgba(255,255,255,0.1);
+    backdrop-filter: blur(4px);
+    padding: 10px;
+    border-radius: 12px;
+}
+
+.scrollList {
+    height: 90%;
+    overflow-y: scroll;
+    padding-right: 6px;
+}
+
+.modeButton {
+    padding: 8px;
+    margin-bottom: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    border: 1px solid rgba(255,255,255,0.1);
+    transition: 0.15s;
+}
+
+.modeButton:hover {
+    filter: brightness(1.2);
+}
+
+.warningBox {
+    position: fixed;
+    top: 60px;
+    right: 10px;
+    padding: 10px 14px;
+    background: rgba(255,0,0,0.55);
+    border-radius: 8px;
+    z-index: 20;
+    display: none;
+    font-size: 14px;
+}
+
+canvas {
+    width: 100vw;
+    height: 100vh;
+}
